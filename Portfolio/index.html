@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Full-Stack Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Serif+Khmer:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">My Portfolio</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home" class="nav-link" data-key="nav-home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-key="nav-about">About</a></li>
+                    <li><a href="#projects" class="nav-link" data-key="nav-projects">Projects</a></li>
+                    <li><a href="#contact" class="nav-link" data-key="nav-contact">Contact</a></li>
+                </ul>
+                <!-- Language Selector -->
+                <select id="language-selector" aria-label="Select Language">
+                    <option value="en">English</option>
+                    <option value="km">Khmer</option>
+                    <option value="es">Spanish</option>
+                    <option value="fr">French</option>
+                </select>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text animate-slide-in-left">
+                    <h2 data-key="hero-title">Hello, I'm chant</h2>
+                    <p class="subtitle" data-key="hero-subtitle">Mobile Full-Stack Developer | Crafting Seamless Web &
+                        Mobile Experiences</p>
+                    <a href="#projects" class="cta-btn" data-key="hero-cta">Explore My Work</a>
+                </div>
+                <div class="hero-image animate-slide-in-right">
+                    <img src="/image/pic1.jpg" alt="Profile Image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="animate-slide-in-bottom" data-key="about-title">About Me</h2>
+            <div class="about-content animate-slide-in-bottom" style="animation-delay: 0.2s;">
+                <p data-key="about-text">I'm a passionate mobile full-stack developer specializing in responsive web and
+                    mobile apps. I excel in HTML, CSS, JavaScript, React Native, and Node.js, delivering user-friendly
+                    and performant solutions.</p>
+                <div class="skills">
+                    <span class="skill animate-pop" data-key="skill-html">HTML5</span>
+                    <span class="skill animate-pop" style="animation-delay: 0.1s;" data-key="skill-css">CSS3</span>
+                    <span class="skill animate-pop" style="animation-delay: 0.2s;" data-key="skill-js">JavaScript</span>
+                    <span class="skill animate-pop" style="animation-delay: 0.3s;" data-key="skill-react">React
+                        Native</span>
+                    <span class="skill animate-pop" style="animation-delay: 0.4s;" data-key="skill-node">Node.js</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="animate-slide-in-bottom" data-key="projects-title">My Projects</h2>
+            <div class="project-grid">
+                <div class="project-card animate-slide-in-bottom" style="animation-delay: 0.1s;">
+                    <img src="project1_css.png" alt="CSS Project">
+                    <h3 data-key="project1-title">Project One</h3>
+                    <p data-key="project1-desc">A responsive e-commerce mobile app with stunning CSS animations.</p>
+                    <a href="#" class="project-link" data-key="project-view">View Project</a>
+                </div>
+                <div class="project-card animate-slide-in-bottom" style="animation-delay: 0.2s;">
+                    <img src="project2_js.png" alt="JavaScript Project">
+                    <h3 data-key="project2-title">Project Two</h3>
+                    <p data-key="project2-desc">A real-time task manager app using JavaScript and WebSocket.</p>
+                    <a href="#" class="project-link" data-key="project-view">View Project</a>
+                </div>
+                <div class="project-card animate-slide-in-bottom" style="animation-delay: 0.3s;">
+                    <img src="project3_html.png" alt="HTML Project">
+                    <h3 data-key="project3-title">Project Three</h3>
+                    <p data-key="project3-desc">A semantic HTML mobile portfolio with modern design.</p>
+                    <a href="#" class="project-link" data-key="project-view">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="animate-slide-in-bottom" data-key="contact-title">Get in Touch</h2>
+            <p class="animate-slide-in-bottom" style="animation-delay: 0.2s;" data-key="contact-text">Let's collaborate
+                on your next mobile or web project!</p>
+            <form id="contact-form" class="animate-slide-in-bottom" style="animation-delay: 0.3s;">
+                <input type="text" placeholder="Your Name" data-key="form-name" required>
+                <input type="email" placeholder="Your Email" data-key="form-email" required>
+                <textarea placeholder="Your Message" data-key="form-message" required></textarea>
+                <button type="submit" class="cta-btn" data-key="form-submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p data-key="footer-text">&copy; 2025 [Your Name]. Crafted with passion. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-link animate-pop" data-key="social-github">GitHub</a>
+                <a href="#" class="social-link animate-pop" style="animation-delay: 0.1s;"
+                    data-key="social-linkedin">LinkedIn</a>
+                <a href="#" class="social-link animate-pop" style="animation-delay: 0.2s;"
+                    data-key="social-twitter">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
